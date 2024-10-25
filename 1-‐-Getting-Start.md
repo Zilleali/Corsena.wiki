@@ -1,0 +1,4 @@
+# 1. Getting Started
+Hi, and welcome to the Corsena User Guide. The User Guide covers all the information needed to use the Corsena theme to build an amazing website, as well as some helpful tips and tricks that will make your experience working with the Corsena theme easier and more enjoyable. If you need any additional assistance while using our theme, you can always submit a ticket to our support forum at **{ Support Ticket Url Missing},** and our support team will be glad to help you out.
+
+You can navigate through different sections of the User Guide by clicking on the links in the menu to the left of your screen. You will also notice that we have highlighted certain parts of the text throughout the User Guide, such as important pieces of information, useful tips, and helpful code snippets, with different formatting for an easier overview. Here are some examples of the different formatting we use for Useful Tips, and Code Snippets:
